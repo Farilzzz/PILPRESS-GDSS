@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Database & Logs
+*.log
+# Exclude raw SQL dumps, but allow schema and seed files
+*.sql
+!database/*.sql
+!backend/database/*.sql
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
